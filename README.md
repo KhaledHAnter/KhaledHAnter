@@ -1,8 +1,7 @@
 # 👋 Hi, I'm Khaled H. Anter
 
 🎯 **Mobile Apps Developer**  
-📱 **Flutter & iOS (Swift/SwiftUI)**  
-🚀 Building clean, scalable and performant apps
+📱 **Flutter & iOS (Swift/SwiftUI)** 
 
 <p align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmM1YnNrYjdxam1iOWJ4OWwyNTdyOGllMXowb2hsM3E0OGU3NWs1dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EZr27ZbJwmjE9PGyLN/giphy.gif" width="350"/>
